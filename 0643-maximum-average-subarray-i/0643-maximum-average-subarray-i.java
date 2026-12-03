@@ -6,8 +6,7 @@ class Solution {
         }
         double maxsum=sum;
         for(int i=k;i<nums.length;i++){
-            sum += nums[i];
-            sum -= nums[i-k];
+            sum += nums[i]-nums[i-k];
             maxsum = Math.max(sum,maxsum);
         }
         return maxsum/k;
