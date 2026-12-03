@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2129-capitalize-the-title](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2129-capitalize-the-title) |
 | [3498-reverse-degree-of-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3498-reverse-degree-of-a-string) |
 | [3813-vowel-consonant-score](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3813-vowel-consonant-score) |
+| [3856-trim-trailing-vowels](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
