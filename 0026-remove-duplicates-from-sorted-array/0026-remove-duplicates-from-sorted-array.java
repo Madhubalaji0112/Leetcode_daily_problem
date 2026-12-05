@@ -12,3 +12,12 @@ class Solution {
         return k+1;
     }
 }
+// class Solution {
+//     public int removeDuplicates(int[] nums) {
+//         LinkedHashSet<Integer> s = new LinkedHashSet<>();
+//         for(int i:nums){
+//             s.add(i);
+//         }
+//         return s.size();
+//     }
+// }
