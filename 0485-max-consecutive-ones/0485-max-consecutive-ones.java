@@ -4,10 +4,11 @@ class Solution {
         while(i<nums.length){
             if(nums[i] == 1){
                 subcou++;
-                count = Math.max(count,subcou);
+                
             }else{
                 subcou = 0;
             }
+            count = Math.max(count,subcou);
             i++;
         }
         return count;
