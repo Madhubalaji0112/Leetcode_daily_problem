@@ -4,10 +4,10 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             if(nums[i] == 1){
                 subcou++;
+                count = Math.max(count,subcou);
             }else{
                 subcou = 0;
             }
-            count = Math.max(count,subcou);
         }
         return count;
     }
