@@ -1,21 +1,37 @@
 class Solution {
     public double minimumAverage(int[] nums) {
         double res = Double.MAX_VALUE;
-        ArrayList<Integer> list = new ArrayList<>();
-        for (int num : nums) {
-            list.add(num);
-        }
-        for(int i=0;i<nums.length/2;i++){
-            float min = Collections.min(list);
-            float max = Collections.max(list);
-            res = Math.min((max+min)/2.0,res);
-            list.remove(Collections.min(list));
-            list.remove(Collections.max(list));
+        Arrays.sort(nums);
+        int left =0;
+        int right=nums.length-1;
+        while(left<right){
+            res = Math.min((nums[left]+nums[right])/2.0,res);
+            left++;
+            right--;
         }
         return res;
 
     }
 }
+
+// class Solution {
+//     public double minimumAverage(int[] nums) {
+//         double res = Double.MAX_VALUE;
+//         ArrayList<Integer> list = new ArrayList<>();
+//         for (int num : nums) {
+//             list.add(num);
+//         }
+//         for(int i=0;i<nums.length/2;i++){
+//             float min = Collections.min(list);
+//             float max = Collections.max(list);
+//             res = Math.min((max+min)/2.0,res);
+//             list.remove(Collections.min(list));
+//             list.remove(Collections.max(list));
+//         }
+//         return res;
+
+//     }
+// }
 
 
 
