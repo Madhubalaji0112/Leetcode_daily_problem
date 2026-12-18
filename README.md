@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3427-sum-of-variable-length-subarrays) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3668-restore-finishing-order](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3668-restore-finishing-order) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1991-find-the-middle-index-in-array) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3427-sum-of-variable-length-subarrays) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Matrix
 |  |
 | ------- |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0509-fibonacci-number) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Divide and Conquer
 |  |
@@ -385,4 +388,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
