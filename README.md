@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -380,4 +381,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
