@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0771-jewels-and-stones) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0287-find-the-duplicate-number) |
+| [0389-find-the-difference](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Pigeonhole Principle
 |  |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0657-robot-return-to-origin) |
