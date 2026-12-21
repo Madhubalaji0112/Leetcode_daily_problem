@@ -4,7 +4,9 @@ class Solution {
         String[] sen = sentence.split(" ");
         int i =1;
         for(String s : sen){
-            if(s.matches("(?i)^[aeiou].*")){
+            char ch = Character.toLowerCase(s.charAt(0));
+            
+            if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
                 sb.append(s);
                 sb.append("ma");
             }else{
@@ -12,9 +14,6 @@ class Solution {
                 char first = con.charAt(0);
                 con.deleteCharAt(0);
                 con.append(first);
-                // sb.append(s);
-                // sb.append(String.valeOf(s.charAt(0)));
-                // sb.deleteCharAt()
                 con.append("ma");
                 sb.append(con);
 
