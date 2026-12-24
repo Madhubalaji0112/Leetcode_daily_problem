@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3427-sum-of-variable-length-subarrays) |
+| [3467-transform-array-by-parity](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3467-transform-array-by-parity) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3668-restore-finishing-order](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3668-restore-finishing-order) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3467-transform-array-by-parity](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3467-transform-array-by-parity) |
 ## Database
 |  |
 | ------- |
@@ -352,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1512-number-of-good-pairs) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3467-transform-array-by-parity](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3467-transform-array-by-parity) |
 ## Number Theory
 |  |
 | ------- |
