@@ -339,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2129-capitalize-the-title](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2129-capitalize-the-title) |
+| [2315-count-asterisks](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2315-count-asterisks) |
 | [2390-removing-stars-from-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3498-reverse-degree-of-a-string) |
 | [3813-vowel-consonant-score](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3813-vowel-consonant-score) |
