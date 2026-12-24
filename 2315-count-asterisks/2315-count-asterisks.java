@@ -8,7 +8,7 @@ class Solution {
             }else if(s.charAt(i) == '|' && p == 1){
                 p--;
             }
-            if( p == 0 && s.charAt(i) == '*'){
+            else if( p == 0 && s.charAt(i) == '*'){
                 res++;
             }
         }
