@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0824-goat-latin](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0824-goat-latin) |
 | [0917-reverse-only-letters](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0917-reverse-only-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2000-reverse-prefix-of-word](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2000-reverse-prefix-of-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2390-removing-stars-from-a-string) |
