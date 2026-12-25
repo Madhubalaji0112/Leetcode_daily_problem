@@ -10,18 +10,12 @@
  */
 class Solution {
     public ListNode insertGreatestCommonDivisors(ListNode head) {
-        if(head == null || head.next == null) return head; 
+        if(head == null) return head; 
         ListNode prev = head;
         ListNode curr = head.next;
         
         while(curr != null){
-            int max = Math.max(prev.val,curr.val);
-            int gcd = 0;
-            for(int i =1;i<=max;i++){
-                if(prev.val%i == 0 && curr.val%i == 0){
-                    gcd = Math.max(gcd,i);
-                } 
-            }
+            int gcd = gcd(prev.val,curr.val);
             prev.next = new ListNode(gcd);
             prev.next.next = curr;
             prev = curr;
@@ -29,5 +23,13 @@ class Solution {
         }
         return head;
 
+    }
+    private int gcd(int a, int b) {
+        while (b != 0) {
+            int temp = a % b;
+            a = b;
+            b = temp;
+        }
+        return a;
     }
 }
