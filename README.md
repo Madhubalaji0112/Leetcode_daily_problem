@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2169-count-operations-to-obtain-zero](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2413-smallest-even-multiple) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Newton's Method
@@ -372,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2413-smallest-even-multiple) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/0206-reverse-linked-list) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Li Chao Tree
 |  |
 | ------- |
