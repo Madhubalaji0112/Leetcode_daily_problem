@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2469-convert-the-temperature) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2169-count-operations-to-obtain-zero](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2169-count-operations-to-obtain-zero) |
 | [2390-removing-stars-from-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3498-reverse-degree-of-a-string) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3813-vowel-consonant-score](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3813-vowel-consonant-score) |
 | [3842-toggle-light-bulbs](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3894-traffic-signal-color) |
