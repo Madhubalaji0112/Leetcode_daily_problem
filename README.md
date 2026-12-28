@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3895-count-digit-appearances](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3895-count-digit-appearances) |
 ## Hash Table
 |  |
 | ------- |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3895-count-digit-appearances) |
 ## Newton's Method
 |  |
 | ------- |
