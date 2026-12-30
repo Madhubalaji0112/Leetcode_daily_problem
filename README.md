@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2798-number-of-employees-who-met-the-target](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3427-sum-of-variable-length-subarrays) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2469-convert-the-temperature) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3516-find-closest-person](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3516-find-closest-person) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Madhubalaji0112/Leetcode_daily_problem/tree/master/3726-remove-zeros-in-decimal-representation) |
