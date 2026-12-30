@@ -4,12 +4,12 @@ class Solution {
         int dist = 0;
         int res=0;
         for(int i=0;i<nums.length;i++){
-            dist = Math.abs(nums[i]-0);
-            
+            dist = Math.abs(nums[i]);
             if(dist<mindist){
                 mindist = dist;
                 res=nums[i];
-            }else if(dist == mindist){
+            }
+            if(dist == mindist){
                 res = Math.max(res,nums[i]);
             }
         }
