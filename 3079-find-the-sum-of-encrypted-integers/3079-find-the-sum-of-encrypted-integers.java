@@ -14,7 +14,11 @@ class Solution {
                 len++;
                 nums[i] /= 10;
             }
-            int num = Integer.parseInt(String.valueOf(max).repeat(len));
+            // int num = Integer.parseInt(String.valueOf(max).repeat(len));
+            int num = 0;
+            for(int j=0;j<len;j++){
+                num = num*10+max;
+            }
             res += num;
         }
         return res;
